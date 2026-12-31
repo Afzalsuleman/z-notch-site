@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?2">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -40,23 +40,24 @@
     <p class="go"><a class="button" href="https://github.com/Afzalsuleman/z-notch#install">Download from GitHub</a><a class="quiet" href="#apps">See every app</a></p>
   </div>
   <div class="mac">
-    <div class="screen"><video data-src="media/hero.mp4" poster="media/hero.jpg" muted loop playsinline preload="none" aria-label="The notch opens and the pointer visits Weather, Calendar, Clipboard, Timers and AI usage"></video></div>
+    <div class="screen"><video data-src="media/hero.mp4?2" poster="media/hero.jpg?2" muted loop playsinline preload="none" aria-label="A note says that Claude needs your input, then the notch opens and the pointer visits Weather, Calendar, Clipboard, Timers and AI usage"></video></div>
     <div class="base"></div>
   </div>
 </section>
 
 <section class="assist" id="assistants" data-alert="claude">
-  <div class="side">
-    <h2>Claude asked you something. Now you'll notice.</h2>
-    <p>You hand over a task, switch windows, and ten minutes later it is still waiting for a yes. Z Notch watches for that and drops a note from the notch, with a sound.</p>
-    <ul>
-      <li><b>Claude Code and the Copilot CLI.</b> It knows whether they want permission or have a question, and in which project.</li>
-      <li><b>One click to the right tab.</b> It brings you to that tab in iTerm2 or Terminal.</li>
-      <li><b>Hand over a to-do.</b> Press the Claude or Copilot button on a task and it starts in a new terminal tab.</li>
-      <li><b>See what's left.</b> Your Claude and Copilot limits, tokens and cost, always one look away.</li>
-    </ul>
+  <div class="top">
+    <h2>Claude or Copilot needs your input? You get notified.</h2>
+    <p>You hand over a task, switch windows, and ten minutes later it is still waiting for a yes. Not any more: the moment it stops for you, a note drops from the notch with a sound.</p>
   </div>
-  <figure><video data-src="media/agent.mp4" poster="media/agent.jpg" muted loop playsinline preload="none" aria-label="Claude waits for permission in a terminal and a note with a Go to terminal button drops from the notch"></video></figure>
+  <div class="two">
+    <figure><video data-src="media/agent.mp4?2" poster="media/agent.jpg?2" muted loop playsinline preload="none" aria-label="Claude asks for permission in a terminal and a note, Claude needs your input, drops from the notch with a Go to terminal button"></video><figcaption><h3>Claude Code asks for permission</h3><p>The note names the project and what it wants.</p></figcaption></figure>
+    <figure><video data-src="media/copilot.mp4" poster="media/copilot.jpg" muted loop playsinline preload="none" aria-label="Copilot has a question in a terminal and a note, Copilot needs your input, drops from the notch"></video><figcaption><h3>Copilot has a question</h3><p>Go to terminal takes you to the right tab in iTerm2 or Terminal.</p></figcaption></figure>
+  </div>
+  <ul>
+    <li><b>Hand over a to-do.</b> Press the Claude or Copilot button on a task and it starts in a new terminal tab.</li>
+    <li><b>See what's left.</b> Your Claude and Copilot limits, tokens and cost, always one look away.</li>
+  </ul>
 </section>
 
 <section class="apps" id="apps">
@@ -79,7 +80,7 @@
 <section class="themes" id="themes" data-look="film">
   <div class="top">
     <h2>Dress it up</h2>
-    <p>Four themes put a moving scene behind glass cards and recolour every icon. Or stay with plain black.</p>
+    <p>Harry Potter, Doomsday, Iron Man or a video of your own: the scene moves behind glass cards and every icon changes with it. Or stay with plain black.</p>
     <div class="looks" role="group" aria-label="Themes" id="looks"></div>
   </div>
   <figure class="look"><div id="scene"></div><figcaption id="note"></figcaption></figure>
@@ -131,8 +132,8 @@
 
 <footer>
   <p><b>Z Notch</b> is a free, independent project by <a href="https://github.com/Afzalsuleman">Afzalsuleman</a>. <a href="https://github.com/Afzalsuleman/z-notch">Source on GitHub</a></p>
-  <p>The videos show the real app with made-up data. Harry Potter, Doomsday and Iron Man are fan themes for private use, with no connection to the owners of those names. Mac is a trademark of Apple Inc. Claude and Copilot belong to Anthropic and GitHub.</p>
+  <p>The videos show the real app with made-up data. Harry Potter, Doomsday and Iron Man are fan themes for private use, with no connection to the owners of those names, to whom their pictures and music belong. Mac is a trademark of Apple Inc. Claude and Copilot belong to Anthropic and GitHub.</p>
 </footer>
-<script src="app.js"></script>
+<script src="app.js?2"></script>
 </body>
 </html>

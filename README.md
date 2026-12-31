@@ -14,4 +14,4 @@ and open http://localhost:4173. Vercel publishes every push to `main`.
 | `media/` | Short videos of the real app, filmed with made-up data, each with a picture for the moment before it loads |
 | `art/` | Our own drawings, the app icon and the icons of the tools |
 
-The pictures of the Harry Potter, Doomsday and Iron Man themes are our own drawings. The page has no material from those films.
+The Harry Potter, Doomsday and Iron Man clips show fan themes of the app. Their pictures belong to the owners of those names, who have no connection to this project.
