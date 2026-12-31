@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f7a74"/><stop offset=".38" stop-color="#6cb79a"/><stop offset=".66" stop-color="#f6d58a"/><stop offset="1" stop-color="#f2ae3d"/></linearGradient>
+    <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fc3a0"/><stop offset="1" stop-color="#6fae90"/></linearGradient>
+    <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f9a80"/><stop offset="1" stop-color="#3b8470"/></linearGradient>
+    <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d7455"/><stop offset="1" stop-color="#1f5a44"/></linearGradient>
+    <linearGradient id="h4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#174b3b"/><stop offset="1" stop-color="#0d3028"/></linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dc9b"/><stop offset="1" stop-color="#5fae9c"/></linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1230" cy="560" r="210" fill="#fbe3a2" opacity=".35"/><circle cx="1230" cy="560" r="150" fill="#fdeebf" opacity=".55"/><circle cx="1230" cy="560" r="100" fill="#fff6dc"/>
+  <path d="M60 330q60-46 130-20 40-50 110-26 60-20 92 34 70-6 92 26H40q-6-10 20-14Z" fill="#fff4d6" opacity=".55"/>
+  <path d="M1080 250q50-34 104-14 40-36 92-10 54-6 74 30H1060q0-6 20-6Z" fill="#fff4d6" opacity=".4"/>
+  <path d="M0 640 170 520l120 70 190-160 170 150 150-90 210 150 180-110 190 120 220-130v480H0Z" fill="url(#h1)"/>
+  <path d="M480 430 590 527 548 520 505 566 462 512 420 528 370 523Z" fill="#fff6dc" opacity=".5"/>
+  <path d="M0 720q180-110 400-40t420-20 420 10 360-40v370H0Z" fill="url(#h2)"/>
+  <path d="M560 760q240-46 520 0t520-10v220H420q30-180 140-210Z" fill="url(#lake)"/>
+  <path d="M0 800q220-90 470-10t330 90 380-10 420-60v190H0Z" fill="url(#h3)"/>
+  <path d="M0 900q260-80 560-20t560 10 480-40v150H0Z" fill="url(#h4)"/>
+  <g fill="#0d3028"><path d="m150 900 34-150 34 150Zm-60 20 26-110 26 110Zm160 0 28-120 28 120ZM1390 890l38-170 38 170Zm84 14 28-124 28 124Zm-150 10 24-104 24 104Z"/></g>
+  <g fill="none" stroke="#174b3b" stroke-width="6" stroke-linecap="round"><path d="M820 300q22-22 40 0 18-22 40 0M930 360q16-16 30 0 14-16 30 0M760 390q14-14 26 0 12-14 26 0"/></g>
+</svg>

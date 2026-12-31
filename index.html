@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Z Notch: fourteen small apps in your Mac's notch</title>
+<meta name="description" content="A free, native Mac app for developers. Timers, meetings, clipboard, notes and music in the notch, and an alert when Claude Code or Copilot waits for you in the terminal.">
+<meta name="theme-color" content="#1f7a74">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Z Notch: fourteen small apps in your Mac's notch">
+<meta property="og:description" content="Free and native. It tells you when Claude or Copilot waits for you, and when a meeting is about to start.">
+<meta property="og:url" content="https://z-notch.vercel.app/">
+<meta property="og:image" content="https://z-notch.vercel.app/art/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://z-notch.vercel.app/">
+<link rel="icon" href="art/icon-64.png">
+<link rel="apple-touch-icon" href="art/icon-256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="notch" id="notch">
+  <nav aria-label="Main">
+    <a class="brand" href="#top"><img src="art/icon-64.png" alt="" width="26" height="26">Z Notch</a>
+    <span class="links"><a href="#assistants">Claude and Copilot</a><a href="#apps">Apps</a><a href="#themes">Themes</a><a href="#questions">Questions</a></span>
+    <a class="get" href="https://github.com/Afzalsuleman/z-notch#install">Download</a>
+  </nav>
+  <div class="drop" id="drop" aria-hidden="true"><i></i><p><b></b><span></span></p><em></em></div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="words">
+    <h1>Fourteen small apps live in your notch</h1>
+    <p>Meetings, timers, clipboard, music, and a nudge when Claude or Copilot is waiting for you in the terminal. Free, native, and made for people who build things.</p>
+    <p class="go"><a class="button" href="https://github.com/Afzalsuleman/z-notch#install">Download from GitHub</a><a class="quiet" href="#apps">See every app</a></p>
+  </div>
+  <div class="mac">
+    <div class="screen"><video data-src="media/hero.mp4" poster="media/hero.jpg" muted loop playsinline preload="none" aria-label="The notch opens and the pointer visits Weather, Calendar, Clipboard, Timers and AI usage"></video></div>
+    <div class="base"></div>
+  </div>
+</section>
+
+<section class="assist" id="assistants" data-alert="claude">
+  <div class="side">
+    <h2>Claude asked you something. Now you'll notice.</h2>
+    <p>You hand over a task, switch windows, and ten minutes later it is still waiting for a yes. Z Notch watches for that and drops a note from the notch, with a sound.</p>
+    <ul>
+      <li><b>Claude Code and the Copilot CLI.</b> It knows whether they want permission or have a question, and in which project.</li>
+      <li><b>One click to the right tab.</b> It brings you to that tab in iTerm2 or Terminal.</li>
+      <li><b>Hand over a to-do.</b> Press the Claude or Copilot button on a task and it starts in a new terminal tab.</li>
+      <li><b>See what's left.</b> Your Claude and Copilot limits, tokens and cost, always one look away.</li>
+    </ul>
+  </div>
+  <figure><video data-src="media/agent.mp4" poster="media/agent.jpg" muted loop playsinline preload="none" aria-label="Claude waits for permission in a terminal and a note with a Go to terminal button drops from the notch"></video></figure>
+</section>
+
+<section class="apps" id="apps">
+  <h2>Point at the notch. Pick an app. Move away and it's gone.</h2>
+  <div class="picker">
+    <div class="list" role="tablist" aria-label="Apps" id="list"></div>
+    <figure id="stage" role="tabpanel"><video id="show" muted playsinline preload="none"></video><figcaption id="about"></figcaption></figure>
+  </div>
+</section>
+
+<section class="closed" data-alert="meeting">
+  <h2>It keeps working when it's closed</h2>
+  <div class="three">
+    <figure><video data-src="media/meeting.mp4" poster="media/meeting.jpg" muted loop playsinline preload="none" aria-label="A meeting note with a Join button drops from the notch"></video><figcaption><h3>Never late to a call</h3><p>A note five minutes before, a spoken reminder at two, and one more at the start. Join is right there. It stays quiet while your microphone is on.</p></figcaption></figure>
+    <figure><video data-src="media/closed.mp4" poster="media/closed.jpg" muted loop playsinline preload="none" aria-label="A running timer beside the closed notch, then the volume level"></video><figcaption><h3>Timers that stay in sight</h3><p>The countdown runs beside the camera while you work. Volume and brightness show up there too.</p></figcaption></figure>
+    <figure><video data-src="media/message.mp4" poster="media/message.jpg" muted loop playsinline preload="none" aria-label="A message is styled in the Ticker app and then runs below the notch"></video><figcaption><h3>Leave a message</h3><p>"Back in five" in moving lights under the notch, for whoever walks up to your desk.</p></figcaption></figure>
+  </div>
+</section>
+
+<section class="themes" id="themes" data-look="film">
+  <div class="top">
+    <h2>Dress it up</h2>
+    <p>Four themes put a moving scene behind glass cards and recolour every icon. Or stay with plain black.</p>
+    <div class="looks" role="group" aria-label="Themes" id="looks"></div>
+  </div>
+  <figure class="look"><div id="scene"></div><figcaption id="note"></figcaption></figure>
+</section>
+
+<section class="order">
+  <figure><video data-src="media/arrange.mp4" poster="media/arrange.jpg" muted loop playsinline preload="none" aria-label="App tiles swap places in Settings"></video></figure>
+  <div class="side">
+    <h2>Your apps, your order</h2>
+    <p>Drop one tile on another and they swap places. Turn off what you don't use. Home always stays first, so you never get lost.</p>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div>
+    <h2>Free. Build it yourself in a few minutes.</h2>
+    <p>No account, no licence key, no trial. Your Mac builds the app from the source, so you can read it, change it and make it your own.</p>
+    <p class="go"><a class="button dark" href="https://github.com/Afzalsuleman/z-notch#install">Download from GitHub</a></p>
+    <p class="fine">Needs macOS 14 or later and Apple's free Command Line Tools. Made for Macs with a notch; other Macs get a small tab at the top.</p>
+  </div>
+  <ol class="steps">
+    <li><h3>Get Apple's tools, if you don't have them</h3><div class="cmd"><code>xcode-select --install</code><button type="button">Copy</button></div></li>
+    <li><h3>Clone Z Notch</h3><div class="cmd"><code>git clone https://github.com/Afzalsuleman/z-notch.git</code><button type="button">Copy</button></div></li>
+    <li><h3>Build and open it</h3><div class="cmd"><code>cd z-notch &amp;&amp; scripts/install.sh</code><button type="button">Copy</button></div></li>
+  </ol>
+</section>
+
+<section class="ask" id="questions">
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Is it really free?</summary><p>Yes. There is nothing to buy and nothing to unlock. The source is on GitHub.</p></details>
+    <details><summary>Why do I build it instead of downloading an app?</summary><p>macOS blocks downloaded apps that are not registered with Apple, which costs their developer a yearly fee. An app you build on your own Mac opens without that. The script does all the work.</p></details>
+    <details><summary>Which Macs does it run on?</summary><p>macOS 14 or later. It is tested on Apple silicon; it also builds for Intel. Without a notch it draws a small tab at the top centre of the screen.</p></details>
+    <details><summary>How does it know that Claude or Copilot is waiting?</summary><p>Both tools keep small status files on your Mac. Z Notch reads them and changes nothing in their settings. These files are not an official interface, so an update of those tools could stop the alerts until Z Notch catches up.</p></details>
+    <details><summary>Which calendars work?</summary><p>Every account in your Mac's Internet Accounts settings, including Google, Microsoft 365, Exchange and iCloud. A work account may need its administrator to allow Apple's Calendar.</p></details>
+    <details><summary>What leaves my Mac?</summary><p>There is no account and no tracking. The forecast comes from open-meteo.com with a rounded position, and Apple Maps completes city names. AI limits come from the claude and copilot tools you are already signed in to. Notes, clips and tasks stay in a folder only you can read.</p></details>
+    <details><summary>Does the clipboard keep my passwords?</summary><p>It skips copies that password managers mark as private. You can also pause it or turn it off.</p></details>
+    <details><summary>Does it drain the battery?</summary><p>Closed, it has very little to do. The moving scenes stop 25 seconds after you last touch the panel, and Dock has no moving scene at all.</p></details>
+    <details><summary>Can I make my own theme?</summary><p>Yes. Choose any video with My video and the colours and icons are taken from it. To go further, change the source and build it again.</p></details>
+    <details><summary>How do I update or remove it?</summary><p>To update, run <code>git pull</code> and <code>scripts/install.sh</code> in the z-notch folder. To remove it, quit Z Notch and move it to the Bin.</p></details>
+  </div>
+</section>
+
+<section class="last">
+  <h2>That black bar has done nothing for long enough</h2>
+  <p class="go"><a class="button" href="https://github.com/Afzalsuleman/z-notch#install">Download from GitHub</a></p>
+</section>
+</main>
+
+<footer>
+  <p><b>Z Notch</b> is a free, independent project by <a href="https://github.com/Afzalsuleman">Afzalsuleman</a>. <a href="https://github.com/Afzalsuleman/z-notch">Source on GitHub</a></p>
+  <p>The videos show the real app with made-up data. Harry Potter, Doomsday and Iron Man are fan themes for private use, with no connection to the owners of those names. Mac is a trademark of Apple Inc. Claude and Copilot belong to Anthropic and GitHub.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
